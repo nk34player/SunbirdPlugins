@@ -1,0 +1,21 @@
+[workspace]
+members  = ["plugins/petpet", "plugins/user-voice-show"]
+resolver = "3"
+
+[workspace.package]
+edition = "2024"
+license = "GPL-3.0-or-later"
+publish = false
+
+[workspace.dependencies]
+# The SDK comes from this Sunbird release (v0.8.9). Bump on purpose, together with types/phoenix.d.ts.
+sunbird-sdk = { git = "https://github.com/sunbird-tools/sunbird", rev = "c0b1d4a347e6b274fd7d924aa92c56f9d32b1bce" }
+
+# Same release profile as Sunbird's plugins/ workspace. Measured: turning LTO off or raising
+# codegen-units made builds slower here, not faster.
+[profile.release]
+codegen-units = 1
+lto           = true
+opt-level     = "z"
+panic         = "abort"
+strip         = true

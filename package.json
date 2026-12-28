@@ -1,0 +1,19 @@
+{
+  "name": "sunbird-plugins",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Equicord plugins ported to Sunbird (Discord Phoenix)",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "build:ts": "node tools/bundle.mjs",
+    "build:rust": "node tools/pack-rust.mjs",
+    "build": "npm run typecheck && npm run build:ts && npm run build:rust",
+    "test": "node --test \"plugins/*/test/*.test.ts\""
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2"
+  }
+}

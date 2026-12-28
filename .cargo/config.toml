@@ -1,0 +1,11 @@
+# Same build settings as Sunbird's plugins/.cargo/config.toml (v0.8.9), plus the parallel
+# frontend: -Zthreads=8 halved a cold plugin build here (31.6 s to 15.1 s on 16 threads).
+[build]
+target = "wasm32-unknown-unknown"
+
+[target.wasm32-unknown-unknown]
+rustflags = [ "-Cpanic=immediate-abort", "-Zunstable-options", "-Zthreads=8" ]
+
+[unstable]
+build-std = [ "panic_abort", "std" ]
+build-std-features = [ "optimize_for_size" ]
