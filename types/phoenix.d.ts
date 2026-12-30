@@ -1,3 +1,5 @@
+// From Sunbird v0.8.9 (crates/runtime/phoenix.d.ts), https://github.com/sunbird-tools/sunbird.
+// Licensed under the European Union Public Licence v. 1.2: see LICENSES/EUPL-1.2.txt.
 // Types for the `phoenix` object every plugin bundle receives.
 
 declare namespace Phoenix {

@@ -1,5 +1,6 @@
 //! Port of Equicord's UserVoiceShow (Nuckyz, LordElias, omaw), built on Sunbird's own
-//! voice-indicator (Renan Giuliasse, amaanq; EUPL-1.2), whose voice tracking and icons it keeps.
+//! voice-indicator (Renan Giuliasse, amaanq), whose voice tracking and icons it keeps. Like
+//! voice-indicator, this plugin is licensed under the EUPL-1.2: see LICENSES/EUPL-1.2.txt.
 //!
 //! An icon next to people in voice: speaker, muted, deafened, or a lock for a channel you can't
 //! see. Equicord shows where they are in a tooltip on hover; Sunbird decorations take no hover,

@@ -93,12 +93,15 @@ tools/               bundler, WASM packer, Windows deploy helper
 
 The plugins target **Sunbird v0.8.9**: `types/phoenix.d.ts` and the `sunbird-sdk` revision in `Cargo.toml` come from that release. Bump them together.
 
-## Credits and licence
+## Licence
 
-Licensed under the [GNU General Public License v3.0 or later](LICENSE).
+The project is licensed under the [MIT License](LICENSE), with two exceptions that keep Sunbird's licence, the [European Union Public Licence 1.2](LICENSES/EUPL-1.2.txt):
 
-- Each plugin ports an Equicord plugin (GPL-3.0). Its original authors are named in the plugin's `author` field.
-- `user-voice-show` builds on Sunbird's own `voice-indicator` plugin by Renan Giuliasse and amaanq, including its voice tracking and its speaker, muted and deafened icons (`plugins/user-voice-show/src/asset/`).
-- `types/phoenix.d.ts` is Sunbird's plugin API definition.
-- Sunbird is licensed under the European Union Public Licence 1.2, which names GPL-3.0 as a compatible licence.
+- [`plugins/user-voice-show/`](plugins/user-voice-show) builds on Sunbird's own `voice-indicator` plugin by Renan Giuliasse and amaanq, including its voice tracking and its speaker, muted and deafened icons.
+- [`types/phoenix.d.ts`](types/phoenix.d.ts) is Sunbird's plugin API definition, copied from the release these plugins target.
+
+## Credits
+
+- Each plugin is a rewrite of an [Equicord](https://github.com/Equicord/Equicord) plugin for Sunbird. The original authors are named in each plugin's `author` field.
+- [Sunbird](https://github.com/sunbird-tools/sunbird) provides the plugin platform, API and SDK these plugins are built on.
 - PetPet downloads its hand frames at runtime from [VenPlugs/petpet](https://github.com/VenPlugs/petpet). They are not part of this repository.
